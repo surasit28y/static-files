@@ -1,0 +1,18 @@
+{
+  "name": "static-files",
+  "user": "ubuntu",
+  "install": "echo \"static-files has no build dependencies; verifying runtime\" && python3 --version && ls files",
+  "terminals": [
+    {
+      "name": "static-server",
+      "command": "python3 -m http.server 8000 --bind 0.0.0.0",
+      "description": "Serves the repository contents (README and the files/ directory) over HTTP at http://localhost:8000 for previewing and downloading the hosted static files."
+    }
+  ],
+  "ports": [
+    {
+      "name": "static-server",
+      "port": 8000
+    }
+  ]
+}
