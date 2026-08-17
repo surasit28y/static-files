@@ -4,4 +4,4 @@
 
 ## Usage
 
-Store and share static files in this repository.
+Store and share static files in this repository. Clone the repo or download files directly from GitHub.
