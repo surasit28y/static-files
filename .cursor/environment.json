@@ -1,0 +1,14 @@
+{
+  "name": "static-files",
+  "install": "python3 --version && ls -la files",
+  "terminals": [
+    {
+      "name": "static-file-server",
+      "command": "python3 -m http.server 8000 --bind 0.0.0.0 --directory /workspace",
+      "description": "Serves the repository over HTTP with a browsable directory listing at http://localhost:8000/. Browse into files/ to view or download stored static files (e.g. brochure_file.pdf)."
+    }
+  ],
+  "ports": [
+    { "name": "static-file-server", "port": 8000 }
+  ]
+}
