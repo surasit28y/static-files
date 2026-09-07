@@ -5,3 +5,7 @@
 ## Usage
 
 Store and share static files in this repository.
+
+## Notes
+
+This repository is intended for lightweight static file hosting — no build step required.
